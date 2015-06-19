@@ -8,5 +8,5 @@ On windows I have a simple batch file that sits in the root of the "AC HL Data F
 This is running through the folders, pulling out all the xml files and pumping them into the file acthCth.user. 
 
 ## Compiling on a Mac
-On the Mac, I've set up an automator task that does pretty much the same thing, except it is a bit more convoluted
+On the Mac, I've set up an automator task that does pretty much the same thing. [This is over here](https://github.com/endtransmission/herolab/blob/master/osXBuildFileWorkflow.zip).
 
