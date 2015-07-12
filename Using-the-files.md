@@ -25,6 +25,6 @@ When you decide to start translating the tome, add the Permanent Adjustment that
 
 Once you have translated the Tome, add the After Effect from the Injuries tab. If you do not already have Knowledge (Mythos), the first injury grants you this for free. Each time one of the Effects is added to the character, it will automatically add the Sanity Loss injury. 
 
-Once you have translated the book, you can start adding spells. The Spells are added as Hindrances, via the Advances tab.
+Once you have translated the book, you can start adding spells. The Spells are added as Hindrances, via the Advances tab. There are no prerequisites on the spells as they can be added through various means
 
 
